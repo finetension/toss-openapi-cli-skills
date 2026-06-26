@@ -1,0 +1,8 @@
+interface:
+  display_name: "Toss Invest"
+  short_description: "Use tosscli for Toss Invest workflows"
+  default_prompt: "Use $toss-invest to check Toss Invest setup with tosscli."
+
+policy:
+  allow_implicit_invocation: true
+

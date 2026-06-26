@@ -1,0 +1,69 @@
+# Toss OpenAPI CLI Skills
+
+Agent skills for using `tosscli` with Toss Open APIs.
+
+This repository is intentionally thin. `tosscli` is the source of truth for
+command behavior, request validation, authentication, JSON output, dry-run
+previews, live mutations, and structured errors. The skills in this repository
+only teach agents how to use the installed CLI.
+
+This package does not call Toss APIs directly. It requires `tosscli` to be
+installed and available on `PATH`.
+
+## Contents
+
+```txt
+.codex-plugin/plugin.json       Codex plugin adapter
+skills/toss-invest/SKILL.md     Toss Invest skill
+skills/toss-invest/agents/      Optional UI metadata
+```
+
+## Canonical Skill
+
+The portable artifact is:
+
+```txt
+skills/toss-invest/
+```
+
+Any agent that supports the Agent Skills `SKILL.md` folder convention should be
+able to use that directory directly.
+
+## Install
+
+### Skills CLI
+
+Use the Skills CLI when available:
+
+```sh
+npx skills add finetension/toss-openapi-cli-skills@toss-invest
+```
+
+### Codex
+
+Install this repository as a Codex plugin. The `.codex-plugin/plugin.json`
+manifest points Codex at `./skills/`.
+
+### Claude Code
+
+Copy or link the canonical skill directory into your Claude skills directory:
+
+```sh
+mkdir -p ~/.claude/skills
+cp -R skills/toss-invest ~/.claude/skills/
+```
+
+### Cursor and Other Agents
+
+Use the same canonical skill directory:
+
+```txt
+skills/toss-invest/
+```
+
+Copy, link, or reference it from the skill directory supported by your agent.
+
+## Skill Shape
+
+The skill stays thin. It tells agents to use the installed `tosscli` help as
+the source of truth and to use dry-run or preview flows before risky actions.

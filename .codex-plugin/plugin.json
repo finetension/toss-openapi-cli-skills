@@ -1,0 +1,35 @@
+{
+  "name": "toss-openapi-cli-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for using tosscli with Toss Open APIs.",
+  "author": {
+    "name": "Fine Tension",
+    "url": "https://github.com/finetension"
+  },
+  "repository": "https://github.com/finetension/toss-openapi-cli-skills",
+  "license": "MIT",
+  "keywords": [
+    "toss",
+    "openapi",
+    "toss-invest",
+    "agent-skills",
+    "cli"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Toss OpenAPI CLI Skills",
+    "shortDescription": "Use tosscli from agents",
+    "longDescription": "Thin agent skills that guide AI agents to use the installed tosscli help, JSON output, and dry-run or preview flows for Toss OpenAPI workflows.",
+    "developerName": "Fine Tension",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Check my Toss Invest setup with tosscli.",
+      "Use tosscli help to inspect an order dry-run workflow.",
+      "Preview a Toss Invest order request without sending it."
+    ]
+  }
+}
