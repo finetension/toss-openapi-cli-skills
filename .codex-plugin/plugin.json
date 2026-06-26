@@ -1,12 +1,12 @@
 {
-  "name": "toss-openapi-cli-skills",
+  "name": "tosscli-skills",
   "version": "0.1.0",
   "description": "Agent skills for using tosscli with Toss Open APIs.",
   "author": {
     "name": "Fine Tension",
     "url": "https://github.com/finetension"
   },
-  "repository": "https://github.com/finetension/toss-openapi-cli-skills",
+  "repository": "https://github.com/finetension/tosscli-skills",
   "license": "MIT",
   "keywords": [
     "toss",
@@ -17,7 +17,7 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Toss OpenAPI CLI Skills",
+    "displayName": "TossCLI Skills",
     "shortDescription": "Use tosscli from agents",
     "longDescription": "Thin agent skills that guide AI agents to use the installed tosscli help, JSON output, and dry-run or preview flows for Toss OpenAPI workflows.",
     "developerName": "Fine Tension",

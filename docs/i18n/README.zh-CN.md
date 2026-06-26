@@ -1,4 +1,4 @@
-# Toss OpenAPI CLI Skills
+# TossCLI Skills
 
 [English](../../README.md) | [한국어](README.ko-KR.md) | 简体中文 | [日本語](README.ja-JP.md)
 
@@ -35,7 +35,7 @@ skills/toss-invest/
 如果可以使用 Skills CLI：
 
 ```sh
-npx skills add finetension/toss-openapi-cli-skills@toss-invest
+npx skills add finetension/tosscli-skills
 ```
 
 ### Codex

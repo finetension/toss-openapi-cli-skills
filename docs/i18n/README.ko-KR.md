@@ -1,4 +1,4 @@
-# Toss OpenAPI CLI Skills
+# TossCLI Skills
 
 [English](../../README.md) | 한국어 | [简体中文](README.zh-CN.md) | [日本語](README.ja-JP.md)
 
@@ -37,7 +37,7 @@ Agent Skills의 `SKILL.md` 폴더 규약을 지원하는 agent라면 이 디렉�
 Skills CLI를 사용할 수 있다면:
 
 ```sh
-npx skills add finetension/toss-openapi-cli-skills@toss-invest
+npx skills add finetension/tosscli-skills
 ```
 
 ### Codex
