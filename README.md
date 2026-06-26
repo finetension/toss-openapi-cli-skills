@@ -1,5 +1,7 @@
 # Toss OpenAPI CLI Skills
 
+English | [한국어](docs/i18n/README.ko-KR.md) | [简体中文](docs/i18n/README.zh-CN.md) | [日本語](docs/i18n/README.ja-JP.md)
+
 Agent skills for using `tosscli` with Toss Open APIs.
 
 This repository is intentionally thin. `tosscli` is the source of truth for
