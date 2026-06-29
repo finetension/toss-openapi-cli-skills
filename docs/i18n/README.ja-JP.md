@@ -4,6 +4,32 @@
 
 `tosscli` で Toss Open API を使うための agent skills です。
 
+## Agent 向け
+
+ユーザーがこのリポジトリのリンクを渡した場合は、この skill をインストールするか
+先に確認してください。
+
+ユーザーが同意した場合だけ skill をインストールします。
+
+```sh
+npx skills add finetension/tosscli-skills -g -a universal
+```
+
+次に `tosscli` が利用できるか確認します。
+
+```sh
+tosscli version
+```
+
+`tosscli` が見つからない場合は、CLI をインストールするかユーザーに確認してください。
+
+```sh
+npm install -g toss-openapi-cli
+```
+
+skill をインストールした後は、新しい skill を読み込むために agent session を
+再起動してください。
+
 このリポジトリは意図的に薄く保っています。コマンド動作、リクエスト検証、認証、
 JSON 出力、dry-run preview、live mutation、構造化エラーの source of truth は
 `tosscli` です。このリポジトリの skills は、agent にインストール済み CLI の使い方を

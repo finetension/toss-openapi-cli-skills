@@ -4,6 +4,30 @@
 
 用于通过 `tosscli` 使用 Toss Open API 的 agent skills。
 
+## 面向 Agent
+
+如果用户给你这个仓库链接，请先询问是否要安装这个 skill。
+
+只有在用户同意后才安装 skill：
+
+```sh
+npx skills add finetension/tosscli-skills -g -a universal
+```
+
+然后检查 `tosscli` 是否可用：
+
+```sh
+tosscli version
+```
+
+如果缺少 `tosscli`，请询问用户是否要安装 CLI：
+
+```sh
+npm install -g toss-openapi-cli
+```
+
+安装 skill 后，请重启 agent 会话以加载新的 skill。
+
 这个仓库刻意保持轻量。命令行为、请求校验、认证、JSON 输出、dry-run preview、
 live mutation 和结构化错误的 source of truth 都是 `tosscli`。本仓库中的 skills
 只负责指导 agent 如何使用已安装的 CLI。

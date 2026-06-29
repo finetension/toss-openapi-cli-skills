@@ -4,6 +4,32 @@ English | [한국어](docs/i18n/README.ko-KR.md) | [简体中文](docs/i18n/READ
 
 Agent skills for using `tosscli` with Toss Open APIs.
 
+## For Agents
+
+If a user gives you this repository link, ask whether they want you to install
+this skill.
+
+Install the skill only after the user agrees:
+
+```sh
+npx skills add finetension/tosscli-skills -g -a universal
+```
+
+Then check whether `tosscli` is available:
+
+```sh
+tosscli version
+```
+
+If `tosscli` is missing, ask whether the user wants you to install the CLI:
+
+```sh
+npm install -g toss-openapi-cli
+```
+
+Restart the agent session after installing the skill so the new skill is
+loaded.
+
 This repository is intentionally thin. `tosscli` is the source of truth for
 command behavior, request validation, authentication, JSON output, dry-run
 previews, live mutations, and structured errors. The skills in this repository
