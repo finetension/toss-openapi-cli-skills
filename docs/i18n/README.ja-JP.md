@@ -68,6 +68,5 @@ skills/toss-invest/
 ## Skill の形
 
 この skill は薄く保ちます。agent に、インストール済み `tosscli` の help を
-source of truth として使い、リスクのある操作の前に dry-run または preview flow を
+コマンド選択、flag、preview 動作、dry-run 動作、実行動作の source of truth として
 使うよう案内します。
-

@@ -15,8 +15,7 @@ tosscli invest --help
 ```
 
 Infer commands from the installed help structure. For the selected command,
-read `--help` only when flags, arguments, or risk are unclear.
+read `--help` only when flags, arguments, or behavior are unclear.
 
-Treat successful stdout as JSON. For risky actions, use `--dry-run` or an
-equivalent preview before live execution.
-
+Treat successful stdout as JSON. Follow the selected command's help for
+preview, dry-run, and execution behavior.

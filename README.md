@@ -68,4 +68,5 @@ Copy, link, or reference it from the skill directory supported by your agent.
 ## Skill Shape
 
 The skill stays thin. It tells agents to use the installed `tosscli` help as
-the source of truth and to use dry-run or preview flows before risky actions.
+the source of truth for command selection, flags, preview behavior, dry-run
+behavior, and execution behavior.

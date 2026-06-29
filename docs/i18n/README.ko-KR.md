@@ -66,6 +66,5 @@ skills/toss-invest/
 
 ## Skill 형태
 
-이 skill은 얇게 유지됩니다. agent에게 설치된 `tosscli` help를 source of truth로
-사용하고, 위험한 작업 전에는 dry-run 또는 preview flow를 사용하도록 안내합니다.
-
+이 skill은 얇게 유지됩니다. agent에게 설치된 `tosscli` help를 command 선택, flag,
+preview 동작, dry-run 동작, 실행 동작의 source of truth로 사용하도록 안내합니다.

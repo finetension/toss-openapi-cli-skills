@@ -64,6 +64,5 @@ skills/toss-invest/
 
 ## Skill 形态
 
-这个 skill 保持轻量。它告诉 agent 使用已安装的 `tosscli` help 作为 source of truth，
-并在执行有风险的操作前使用 dry-run 或 preview flow。
-
+这个 skill 保持轻量。它告诉 agent 使用已安装的 `tosscli` help 作为命令选择、flag、
+preview 行为、dry-run 行为和执行行为的 source of truth。
