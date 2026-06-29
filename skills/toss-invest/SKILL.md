@@ -7,15 +7,6 @@ description: Use when a user asks an agent to perform Toss Invest tasks through 
 
 Use `tosscli` as the executor.
 
-If `tosscli` is not available on `PATH`, tell the user to install it before
-continuing:
-
-```sh
-npm install -g toss-openapi-cli
-```
-
-After installation, verify `tosscli version`.
-
 If you do not already know the installed `tosscli` command structure, inspect
 the full command registry once:
 
@@ -34,3 +25,6 @@ Use the selected command's help as the source of truth for arguments, flags,
 constraints, preview behavior, and execution behavior.
 
 Treat successful stdout as JSON.
+
+If `tosscli` is missing, ask the user to install it with
+`npm install -g toss-openapi-cli`, then verify `tosscli version`.
