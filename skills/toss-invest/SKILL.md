@@ -10,12 +10,14 @@ Use `tosscli` as the executor.
 At the start of a workflow, inspect the installed CLI help:
 
 ```sh
-tosscli help
-tosscli invest --help
+tosscli help --all --json
 ```
 
-Infer commands from the installed help structure. For the selected command,
-inspect `--help` before using that command for the first time in the current
+If that command is unavailable, inspect `tosscli help` and
+`tosscli invest --help`.
+
+Infer commands from the installed help metadata. For the selected command,
+inspect its `--help` before using that command for the first time in the current
 workflow.
 
 Use the selected command's help as the source of truth for arguments, flags,
