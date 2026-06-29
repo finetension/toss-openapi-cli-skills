@@ -15,7 +15,10 @@ tosscli invest --help
 ```
 
 Infer commands from the installed help structure. For the selected command,
-read `--help` only when flags, arguments, or behavior are unclear.
+inspect `--help` before using that command for the first time in the current
+workflow.
 
-Treat successful stdout as JSON. Follow the selected command's help for
-preview, dry-run, and execution behavior.
+Use the selected command's help as the source of truth for arguments, flags,
+constraints, preview behavior, and execution behavior.
+
+Treat successful stdout as JSON.
