@@ -7,7 +7,8 @@ description: Use when a user asks an agent to perform Toss Invest tasks through 
 
 Use `tosscli` as the executor.
 
-At the start of a workflow, inspect the installed CLI help:
+If you do not already know the installed `tosscli` command structure, inspect
+the full command registry once:
 
 ```sh
 tosscli help --all --json
@@ -16,9 +17,9 @@ tosscli help --all --json
 If that command is unavailable, inspect `tosscli help` and
 `tosscli invest --help`.
 
-Infer commands from the installed help metadata. For the selected command,
-inspect its `--help` before using that command for the first time in the current
-workflow.
+Do not repeat the full registry inspection within the same workflow unless the
+installed CLI appears to have changed. For the selected command, inspect its
+`--help` before using that command for the first time in the current workflow.
 
 Use the selected command's help as the source of truth for arguments, flags,
 constraints, preview behavior, and execution behavior.
