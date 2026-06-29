@@ -7,6 +7,16 @@ description: Use when a user asks an agent to perform Toss Invest tasks through 
 
 Use `tosscli` as the executor.
 
+If `tosscli` is not available on `PATH`, tell the user to install it before
+continuing:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/finetension/toss-openapi-cli/main/install.sh | sh
+```
+
+After installation, verify `tosscli version`. If the installer reports that its
+install directory is not on `PATH`, tell the user to follow that PATH guidance.
+
 If you do not already know the installed `tosscli` command structure, inspect
 the full command registry once:
 
